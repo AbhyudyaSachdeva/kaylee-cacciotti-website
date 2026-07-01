@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Kaylee Cacciotti | Dancer · Educator · Doctor of Chiropractic</title>
+<meta name="description" content="Kaylee Cacciotti – BFA Performance Dance & Doctor of Chiropractic. Helping dancers perform better, move smarter & stay injury-free."/>
+<meta property="og:title" content="Kaylee Cacciotti | Dancer · Educator · Doctor of Chiropractic"/>
+<meta property="og:description" content="Professional dancer, dance educator, and Doctor of Chiropractic helping athletes move smarter."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav id="navbar" class="navbar">
+  <a href="#home" class="nav-logo">Kaylee <span>Cacciotti</span></a>
+  <button class="burger" id="burger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#chiropractic">Chiropractic</a></li>
+    <li><a href="#dance">Dance</a></li>
+    <li><a href="#events">Events</a></li>
+    <li><a href="#resources">Resources</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+      <span class="icon-sun">☀</span><span class="icon-moon">☽</span>
+    </button>
+    <button class="btn-gold" onclick="openModal('bookingModal')">Book Now</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-bg">
+    <img src="images/hero_bg.png" alt="Dance background" class="hero-img"/>
+    <div class="hero-overlay"></div>
+  </div>
+  <div class="hero-content reveal">
+    <p class="hero-tag">Professional Dancer · Dance Educator · Doctor of Chiropractic</p>
+    <h1 class="hero-title">Helping Dancers<br/><em>Perform Better,</em><br/>Move Smarter &amp;<br/>Stay Injury‑Free</h1>
+    <p class="hero-sub">BFA Performance Dance &nbsp;·&nbsp; Canadian Memorial Chiropractic College</p>
+    <div class="hero-ctas">
+      <button class="btn-gold" onclick="openModal('bookingModal')">Book a Consultation</button>
+      <a href="#events" class="btn-outline">Upcoming Events</a>
+    </div>
+    <p class="hero-handle"><a href="https://instagram.com/cachattack" target="_blank" rel="noopener">@cachattack</a></p>
+  </div>
+  <a href="#about" class="scroll-hint" aria-label="Scroll down">
+    <span class="scroll-arrow">↓</span>
+  </a>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section about-section">
+  <div class="container about-grid">
+    <div class="about-image-wrap reveal">
+      <div class="about-img-frame">
+        <img src="images/kaylee_portrait.png" alt="Kaylee Cacciotti – Portrait" class="about-portrait"/>
+        <div class="about-badge">
+          <span class="badge-title">Dr. Kaylee Cacciotti</span>
+          <span class="badge-sub">DC · BFA</span>
+        </div>
+      </div>
+      <div class="about-grad-frame">
+        <img src="images/chiro_session.png" alt="Kaylee Cacciotti graduation – CMCC" class="about-grad"/>
+      </div>
+    </div>
+    <div class="about-content reveal">
+      <span class="section-tag">About</span>
+      <h2 class="section-title">Where <em>Movement</em><br/>Meets Medicine</h2>
+      <p>Kaylee Cacciotti is a uniquely positioned healthcare professional who combines over a decade of elite dance training with a Doctorate of Chiropractic from the prestigious <strong>Canadian Memorial Chiropractic College</strong>.</p>
+      <p>A graduate with a <strong>BFA in Performance Dance</strong>, Kaylee competed and performed at the highest levels before channelling her passion for the body in motion into evidence‑based healthcare. She understands, from lived experience, what dancers demand of themselves — and what happens when the body breaks down.</p>
+      <p>Her mission is simple: keep dancers performing at their best, prevent injuries before they happen, and rehabilitate athletes back to full artistry faster than ever.</p>
+      <div class="credentials">
+        <div class="cred-item"><span class="cred-icon">🎓</span><div><strong>Doctor of Chiropractic</strong><span>Canadian Memorial Chiropractic College</span></div></div>
+        <div class="cred-item"><span class="cred-icon">🩰</span><div><strong>BFA Performance Dance</strong><span>10+ years elite training &amp; performance</span></div></div>
+        <div class="cred-item"><span class="cred-icon">🏆</span><div><strong>Dance Educator</strong><span>Workshops · Masterclasses · Private Coaching</span></div></div>
+      </div>
+      <blockquote class="mission-quote">"I believe every dancer deserves to move freely, perform powerfully, and recover intelligently — for the long term."</blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- CHIROPRACTIC -->
+<section id="chiropractic" class="section chiro-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Chiropractic Care</span>
+      <h2 class="section-title">Precision Care for<br/><em>Elite Performers</em></h2>
+      <p class="section-sub">Specialised chiropractic for dancers, athletes, and active individuals who demand more from their bodies.</p>
+    </div>
+    <div class="services-grid reveal">
+      <div class="service-card">
+        <div class="service-icon">🛡️</div>
+        <h3>Injury Prevention</h3>
+        <p>Biomechanical screening, movement pattern analysis, and personalised prevention protocols designed for dancers.</p>
+        <ul><li>Postural assessment</li><li>Functional movement screening</li><li>Custom prevention plans</li></ul>
+      </div>
+      <div class="service-card featured">
+        <div class="service-icon">⚡</div>
+        <h3>Performance Optimisation</h3>
+        <p>Unlock peak physical output through spinal optimisation, nervous system balance, and joint mobility enhancement.</p>
+        <ul><li>Spinal adjustments</li><li>Soft tissue therapy</li><li>Mobility &amp; flexibility protocols</li></ul>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🔄</div>
+        <h3>Rehabilitation</h3>
+        <p>Evidence‑based rehab to return you to full performance after injury — with strategies to prevent recurrence.</p>
+        <ul><li>Gradual return‑to‑dance</li><li>Strength &amp; conditioning</li><li>Pain management</li></ul>
+      </div>
+    </div>
+    <div class="faq-wrap reveal">
+      <h3 class="faq-title">Frequently Asked Questions</h3>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q">Do I need a referral to see Dr. Cacciotti?</button>
+          <div class="faq-a"><p>No referral is needed. Chiropractors are primary healthcare providers and you can book directly through this site.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">How many sessions will I need?</button>
+          <div class="faq-a"><p>Every body is different. After an initial assessment, Dr. Cacciotti will outline a personalised treatment plan with clear milestones.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Do you work with dancers specifically?</button>
+          <div class="faq-a"><p>Absolutely. With a BFA in Performance Dance herself, Kaylee has first-hand understanding of the demands placed on a dancer's body.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Is chiropractic care covered by insurance?</button>
+          <div class="faq-a"><p>Most extended health benefit plans include chiropractic coverage. We recommend checking with your provider ahead of your visit.</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="section-cta reveal">
+      <button class="btn-gold large" onclick="openModal('bookingModal')">Book a Chiropractic Appointment</button>
+    </div>
+  </div>
+</section>
+
+<!-- DANCE EDUCATION -->
+<section id="dance" class="section dance-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Dance Education</span>
+      <h2 class="section-title">Train with a<br/><em>Professional</em></h2>
+      <p class="section-sub">From private coaching to large-scale masterclasses — rooted in technique, fuelled by passion.</p>
+    </div>
+    <div class="dance-grid reveal">
+      <div class="dance-card">
+        <img src="images/dance_workshop.png" alt="Dance workshop" class="dance-card-img"/>
+        <div class="dance-card-body">
+          <h3>Workshops</h3>
+          <p>Intensive group sessions focused on technique, artistry, and performance quality for dancers of all levels.</p>
+          <span class="tag-pill">All Levels</span>
+        </div>
+      </div>
+      <div class="dance-card">
+        <img src="images/dance_performance.png" alt="Dance masterclass" class="dance-card-img"/>
+        <div class="dance-card-body">
+          <h3>Masterclasses</h3>
+          <p>High-intensity, professionally led classes covering contemporary, jazz, and performance styles.</p>
+          <span class="tag-pill">Intermediate+</span>
+        </div>
+      </div>
+      <div class="dance-card">
+        <img src="images/kaylee_portrait.png" alt="Private coaching" class="dance-card-img"/>
+        <div class="dance-card-body">
+          <h3>Private Coaching</h3>
+          <p>One-on-one sessions tailored to your specific goals — technique refinement, audition prep, or injury-safe training.</p>
+          <span class="tag-pill">Personalised</span>
+        </div>
+      </div>
+    </div>
+    <div class="testimonials reveal">
+      <h3 class="faq-title">What Students Say</h3>
+      <div class="testimonial-slider" id="testimonialSlider">
+        <div class="testimonial active">
+          <p>"Kaylee's workshop completely transformed my relationship with movement. Her blend of dance expertise and chiropractic knowledge is unmatched."</p>
+          <cite>— Emma R., Contemporary Dancer</cite>
+        </div>
+        <div class="testimonial">
+          <p>"I came to Kaylee with a chronic hip injury that had stopped my dancing for months. After her treatment plan, I was back performing in 6 weeks."</p>
+          <cite>— Marcus T., Competitive Dancer</cite>
+        </div>
+        <div class="testimonial">
+          <p>"The masterclass was incredible. Kaylee pushes you to your edge while keeping safety front and centre. You can feel her passion in every correction."</p>
+          <cite>— Sofia M., Dance Student</cite>
+        </div>
+      </div>
+      <div class="testimonial-dots" id="testimonialDots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section id="events" class="section events-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Events</span>
+      <h2 class="section-title">Upcoming<br/><em>Schedule</em></h2>
+    </div>
+    <div class="events-layout reveal">
+      <div class="calendar-wrap">
+        <div class="cal-header">
+          <button id="calPrev" class="cal-nav">‹</button>
+          <span id="calMonthYear" class="cal-month"></span>
+          <button id="calNext" class="cal-nav">›</button>
+        </div>
+        <div class="cal-grid" id="calGrid"></div>
+      </div>
+      <div class="events-list" id="eventsList">
+        <p class="events-placeholder">Select a highlighted date to see event details.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESOURCES -->
+<section id="resources" class="section resources-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Resources</span>
+      <h2 class="section-title">Your <em>Knowledge</em> Hub</h2>
+      <p class="section-sub">Free exercise guides, mobility routines, and injury prevention tips for dancers.</p>
+    </div>
+    <div class="resources-controls reveal">
+      <input type="search" id="resourceSearch" class="resource-search" placeholder="Search resources…" aria-label="Search resources"/>
+      <div class="filter-tags" id="filterTags">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="mobility">Mobility</button>
+        <button class="filter-btn" data-filter="strength">Strength</button>
+        <button class="filter-btn" data-filter="recovery">Recovery</button>
+        <button class="filter-btn" data-filter="tips">Tips</button>
+      </div>
+    </div>
+    <div class="resources-grid reveal" id="resourcesGrid"></div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="section gallery-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Gallery</span>
+      <h2 class="section-title">In <em>Motion</em></h2>
+    </div>
+    <div class="masonry-grid reveal" id="masonryGrid"></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section contact-section">
+  <div class="container contact-grid">
+    <div class="contact-info reveal">
+      <span class="section-tag">Contact</span>
+      <h2 class="section-title">Let's <em>Connect</em></h2>
+      <p>Ready to start your journey? Reach out and Kaylee will respond within 24 hours.</p>
+      <div class="contact-items">
+        <div class="contact-item"><span>📧</span><a href="mailto:hello@kayleecacciotti.com">hello@kayleecacciotti.com</a></div>
+        <div class="contact-item"><span>📸</span><a href="https://instagram.com/cachattack" target="_blank" rel="noopener">@cachattack</a></div>
+        <div class="contact-item"><span>📍</span><span>Toronto, Ontario, Canada</span></div>
+      </div>
+      <div class="social-links">
+        <a href="https://instagram.com/cachattack" target="_blank" rel="noopener" class="social-btn" aria-label="Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </a>
+        <a href="https://tiktok.com/@cachattack" target="_blank" rel="noopener" class="social-btn" aria-label="TikTok">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.84a8.2 8.2 0 004.83 1.55V6.94a4.85 4.85 0 01-1.06-.25z"/></svg>
+        </a>
+      </div>
+      <div class="map-embed">
+        <div class="map-placeholder">
+          <span>📍</span>
+          <p>Toronto, Ontario, Canada</p>
+          <small>Serving the Greater Toronto Area</small>
+        </div>
+      </div>
+    </div>
+    <div class="contact-form-wrap reveal">
+      <form class="contact-form" id="contactForm" novalidate>
+        <h3>Send a Message</h3>
+        <div class="form-group">
+          <input type="text" id="cf-name" name="name" required placeholder=" "/>
+          <label for="cf-name">Full Name *</label>
+        </div>
+        <div class="form-group">
+          <input type="email" id="cf-email" name="email" required placeholder=" "/>
+          <label for="cf-email">Email Address *</label>
+        </div>
+        <div class="form-group">
+          <input type="tel" id="cf-phone" name="phone" placeholder=" "/>
+          <label for="cf-phone">Phone Number</label>
+        </div>
+        <div class="form-group">
+          <select id="cf-service" name="service">
+            <option value="" disabled selected>Select a service…</option>
+            <option>Chiropractic Consultation</option>
+            <option>Dance Workshop</option>
+            <option>Private Coaching</option>
+            <option>Masterclass</option>
+            <option>General Enquiry</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <textarea id="cf-message" name="message" rows="4" required placeholder=" "></textarea>
+          <label for="cf-message">Message *</label>
+        </div>
+        <button type="submit" class="btn-gold large" id="cfSubmit">Send Message</button>
+        <div class="form-feedback" id="cfFeedback"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter-section">
+  <div class="container newsletter-inner reveal">
+    <div>
+      <h3>Stay in the Loop</h3>
+      <p>Workshops, tips, and exclusive content delivered to your inbox.</p>
+    </div>
+    <form class="newsletter-form" id="newsletterForm">
+      <input type="email" name="email" placeholder="Your email address" required/>
+      <button type="submit" class="btn-gold">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="nav-logo">Kaylee <span>Cacciotti</span></span>
+      <p>Dancer · Educator · Doctor of Chiropractic</p>
+      <p class="footer-handle"><a href="https://instagram.com/cachattack" target="_blank" rel="noopener">@cachattack</a></p>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#chiropractic">Chiropractic</a></li>
+        <li><a href="#dance">Dance Education</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#resources">Resources</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <p><a href="mailto:hello@kayleecacciotti.com">hello@kayleecacciotti.com</a></p>
+      <p>Toronto, Ontario, Canada</p>
+      <div class="footer-social">
+        <a href="https://instagram.com/cachattack" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
+        <a href="https://tiktok.com/@cachattack" target="_blank" rel="noopener" aria-label="TikTok">TT</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© <span id="footerYear"></span> Kaylee Cacciotti. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- FLOATING BOOK NOW -->
+<button class="float-book" id="floatBook" onclick="openModal('bookingModal')" aria-label="Book Now">
+  <span>Book Now</span>
+</button>
+
+<!-- BOOKING MODAL -->
+<div class="modal-overlay" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookModalTitle">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('bookingModal')" aria-label="Close">✕</button>
+    <h3 id="bookModalTitle">Book a Session</h3>
+    <p>Fill in your details and Kaylee will confirm your appointment within 24 hours.</p>
+    <form id="bookingForm" novalidate>
+      <div class="form-group"><input type="text" name="name" required placeholder=" "/><label>Full Name *</label></div>
+      <div class="form-group"><input type="email" name="email" required placeholder=" "/><label>Email *</label></div>
+      <div class="form-group"><input type="tel" name="phone" placeholder=" "/><label>Phone</label></div>
+      <div class="form-group">
+        <select name="service">
+          <option value="" disabled selected>Select service…</option>
+          <option>Chiropractic Consultation</option>
+          <option>Dance Workshop</option>
+          <option>Private Coaching</option>
+          <option>Masterclass</option>
+        </select>
+      </div>
+      <div class="form-group"><input type="date" name="date"/></div>
+      <div class="form-group"><textarea name="notes" rows="3" placeholder="Additional notes…"></textarea></div>
+      <button type="submit" class="btn-gold large">Request Booking</button>
+      <div class="form-feedback" id="bookFeedback"></div>
+    </form>
+  </div>
+</div>
+
+<!-- EVENT REGISTRATION MODAL -->
+<div class="modal-overlay" id="eventModal" role="dialog" aria-modal="true" aria-labelledby="eventModalTitle">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('eventModal')" aria-label="Close">✕</button>
+    <h3 id="eventModalTitle">Register for Event</h3>
+    <div id="eventModalDetails" class="event-modal-details"></div>
+    <form id="eventRegForm" novalidate>
+      <input type="hidden" name="eventId" id="regEventId"/>
+      <div class="form-group"><input type="text" name="name" required placeholder=" "/><label>Full Name *</label></div>
+      <div class="form-group"><input type="email" name="email" required placeholder=" "/><label>Email *</label></div>
+      <button type="submit" class="btn-gold large">Register Now</button>
+      <div class="form-feedback" id="eventFeedback"></div>
+    </form>
+  </div>
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">✕</button>
+  <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous image">‹</button>
+  <img id="lightboxImg" src="" alt="Gallery image"/>
+  <button class="lightbox-next" id="lightboxNext" aria-label="Next image">›</button>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
